@@ -1,0 +1,27 @@
+# Logs del proyecto
+logs/
+*.log
+
+# Ambientes virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Herramientas y tests
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Salidas de pruebas
+tests/outputs/
+
+# Archivos de texto y notebooks
+*.txt
+*.ipynb
